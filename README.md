@@ -111,15 +111,6 @@ A collection of coursework and hands-on web-development exercises.
 
 No installation, build command, or environment variables are required.
 
-## Deploy on Render
-
-1. Push the three site files to a GitHub repository.
-2. In Render, select **New** → **Static Site** and connect that repository.
-3. Use these settings:
-   - **Build Command:** leave blank
-   - **Publish Directory:** `.`
-4. Select **Deploy Static Site**.
-
 ## Author
 
 **Shraddha Bhakre**
